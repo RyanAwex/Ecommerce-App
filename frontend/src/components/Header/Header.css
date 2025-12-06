@@ -1,0 +1,154 @@
+.site-header {
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  position: fixed;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid var(--gray-200);
+  width: 100%;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.nav-links {
+  display: none; /* Hidden on mobile */
+  gap: 2rem;
+  align-items: center;
+}
+
+.nav-link {
+  color: var(--gray-600);
+  transition: color 0.3s ease;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: baseline;
+}
+.nav-link.second {
+  padding-left: 20px;
+  height: 60px;
+}
+
+.nav-link:hover {
+  color: var(--black);
+}
+.nav-link.second:hover {
+  color: var(--black);
+  background-color: hsl(0, 0%, 70%);
+}
+
+.hamburger-cart {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.cart-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cart-icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cart-icon p {
+  position: absolute;
+  top: -3px;
+  right: -5px;
+  background-color: hsl(0, 0%, 10%);
+  height: 18px;
+  width: 18px;
+  color: white;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: small;
+}
+
+.hamburger-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.hamburger-menu svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* second nav */
+
+.second-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: baseline;
+  justify-content: left;
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: none;
+}
+
+.second-nav.active {
+  display: flex;
+}
+
+.close-btn-div {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding: 0 45px;
+  margin-bottom: 20px;
+}
+
+.second-nav button {
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 50%;
+  background-color: transparent;
+  transition: 0.2s;
+}
+.second-nav button:hover {
+  transform: scale(1.15);
+}
+
+.second-nav-links {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  /* justify-content: space-between; */
+  /* gap: 30px; */
+  width: 100%;
+}

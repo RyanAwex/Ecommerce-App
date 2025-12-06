@@ -1,0 +1,9 @@
+.main-accessories {
+  font-family: "Inter", sans-serif;
+  background-color: var(--white);
+  color: var(--gray-800);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  padding: 40px 40px;
+}

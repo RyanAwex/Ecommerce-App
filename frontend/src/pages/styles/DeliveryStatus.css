@@ -1,0 +1,78 @@
+.delivery-status-page {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  /* margin-top: 100px; */
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.delivery-status-page h1 {
+  text-align: center;
+  margin-bottom: 32px;
+  color: #2e7d32;
+}
+
+.delivery-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.delivery-card {
+  display: flex;
+  align-items: center;
+  background: #f6f6f6;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.delivery-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 18px;
+  background: #e0e0e0;
+}
+
+.delivery-info {
+  flex: 1;
+}
+
+.delivery-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.delivery-status {
+  font-size: 0.95rem;
+  color: #388e3c;
+  margin-bottom: 8px;
+}
+
+.delivery-progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #c8e6c9;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.delivery-progress {
+  height: 100%;
+  background: linear-gradient(90deg, #43a047 60%, #81c784 100%);
+  border-radius: 4px;
+  transition: width 0.5s;
+}
+
+.delivery-note {
+  margin-top: 32px;
+  text-align: center;
+  color: #888;
+  font-size: 0.95rem;
+}

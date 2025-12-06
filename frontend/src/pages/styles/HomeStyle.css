@@ -1,0 +1,110 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--white);
+  color: var(--gray-800);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+/* Utility Classes */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.second-container {
+  width: 250px;
+  padding: 8px 0;
+}
+
+/* Footer */
+
+/* Responsive Media Queries */
+@media (min-width: 800px) {
+  .nav-links {
+    display: flex;
+  }
+
+  .second-container {
+    display: none;
+  }
+
+  .second-nav.active {
+    display: none;
+  }
+
+  .hamburger-menu {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: 3.75rem;
+  }
+
+  .hero-description {
+    font-size: 1.5rem;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media (min-width: 1150px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .hero .container {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-description {
+    font-size: 1.125rem;
+  }
+
+  .hero-buttons {
+    justify-content: center; /* Center buttons on mobile */
+  }
+
+  /* Re-order elements on mobile so image is on top */
+  .hero-content {
+    order: 2;
+  }
+  .hero-image {
+    order: 1;
+  }
+
+  .products-grid {
+    margin: 0 4rem;
+  }
+}
+
+@media (max-width: 650px) {
+  .products-grid {
+    margin: 0 2rem;
+  }
+}
+@media (max-width: 550px) {
+  .products-grid {
+    margin: 0;
+  }
+  .btn {
+    padding: 0.5rem 1.5rem;
+  }
+}

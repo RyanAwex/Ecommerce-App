@@ -1,0 +1,323 @@
+/* image section */
+.product-page-main {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  padding-top: 60px;
+  /* background-color: #f5f5f7; */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+  position: relative;
+}
+
+.product-back-button {
+  /* padding: 10px 10px; */
+  position: absolute;
+  top: 88px;
+  left: 18px;
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: black;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.product-back-button:hover {
+  transform: scale(1.05);
+}
+.product-back-button:active {
+  transform: scale(0.95);
+}
+
+.product-gallery-container {
+  width: 50%;
+  height: calc(100vh - 70px);
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  padding: 20px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.main-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+  transition: transform 0.3s ease-in-out;
+}
+
+.slider-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.7);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  font-weight: 300;
+  color: #555;
+  cursor: pointer;
+  z-index: 10;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out, transform 0.2s ease;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.main-image-wrapper:hover .slider-button {
+  opacity: 1;
+}
+
+.slider-button:hover {
+  transform: translateY(-50%) scale(1.1);
+}
+
+.slider-button.prev-button {
+  left: 20px;
+}
+
+.slider-button.next-button {
+  right: 20px;
+}
+
+.thumbnail-navigation {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.thumbnail {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out,
+    border 0.2s ease-in-out;
+  border: 2px solid transparent;
+}
+
+.thumbnail:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.thumbnail.active {
+  border-color: #007aff;
+  box-shadow: 0 0 0 2px rgba(0, 122, 255, 0.5);
+  transform: scale(1.05);
+}
+
+/*Here*/
+
+/* description section */
+.product-details {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.details-wrapper {
+  max-width: 45 0px;
+  text-align: left;
+}
+
+.product-title {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin-bottom: 8px;
+  line-height: 1.1;
+}
+
+.product-tagline {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #1d1d1f;
+  margin-bottom: 24px;
+}
+
+.product-description {
+  font-size: 1.1rem;
+  color: #515154;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.product-variations {
+  margin-bottom: 32px;
+  width: 100%;
+  display: flex;
+  justify-content: baseline;
+  gap: 20px;
+}
+.product-variations button {
+  height: 30px;
+  width: auto;
+  padding: 0 10px;
+  border: 1px solid rgb(59, 59, 59);
+  font-size: 15px;
+  border-radius: 50px;
+  color: black;
+  background-color: #fff;
+  transition: 0.1s;
+}
+.product-variations button:active {
+  transform: scale(0.95);
+}
+
+.product-variations button.active {
+  background-color: black;
+  color: white;
+}
+
+.product-price {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #1d1d1f;
+  margin-bottom: 24px;
+}
+.btn {
+  padding: 10px 25px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 980px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-right: 10px;
+}
+.add-button {
+  color: black;
+  border: 2px solid black;
+  background-color: white;
+}
+.add-button:hover {
+  background-color: rgb(241, 241, 241);
+}
+
+.buy-button {
+  background-color: #0077ed;
+  border: 2px solid #0077ed;
+  color: white;
+}
+.buy-button:hover {
+  background-color: #006ad4;
+  border: 2px solid #006ad4;
+}
+.add-button:active,
+.buy-button:active {
+  transform: scale(0.95);
+}
+
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .product-gallery-container {
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .main-image {
+    max-width: 70%;
+    max-height: 70%;
+  }
+
+  .product-gallery,
+  .product-details {
+    padding: 30px;
+  }
+
+  .details-wrapper {
+    text-align: center;
+  }
+
+  .product-variations {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .product-title {
+    font-size: 2.5rem;
+  }
+
+  .product-tagline {
+    font-size: 1.2rem;
+  }
+}
+
+.add-to-cart-popup {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #4caf50;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+  animation: fadeInOut 3s ease-in-out;
+}
+
+.add-to-cart-popup svg {
+  stroke: white;
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+  15% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  85% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+}
