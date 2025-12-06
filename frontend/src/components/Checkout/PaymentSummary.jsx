@@ -9,7 +9,9 @@ function PaymentSummary({ cart }) {
 
   useEffect(() => {
     const paymentPrices = async () => {
-      const res = await axios.get(`/api/cart-items/payment`);
+      const res = await axios.get(
+        `https://backend-ecommerce-brown-gamma.vercel.app/api/cart-items/payment`
+      );
       setPrices(res.data);
     };
     paymentPrices();

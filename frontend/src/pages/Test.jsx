@@ -7,7 +7,9 @@ function Test() {
 
   useEffect(() => {
     const getProducts = async () => {
-      const res = await axios.get("/api/products");
+      const res = await axios.get(
+        `https://backend-ecommerce-brown-gamma.vercel.app/api/products`
+      );
       setTest(res.data);
     };
     getProducts();

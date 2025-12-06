@@ -28,11 +28,14 @@ function ProductDescription({ product, loadCart }) {
   };
 
   const AddProduct = async (productId) => {
-    await axios.post("/api/cart-items", {
-      productId,
-      quantity: 1,
-      variationId: selectedVariation.id,
-    });
+    await axios.post(
+      `https://backend-ecommerce-brown-gamma.vercel.app/api/cart-items`,
+      {
+        productId,
+        quantity: 1,
+        variationId: selectedVariation.id,
+      }
+    );
     await loadCart();
 
     setShowPopup(true);

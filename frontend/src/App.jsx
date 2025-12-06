@@ -19,12 +19,16 @@ function App() {
   // const [error, setError] = useState(null);
 
   const loadProducts = async () => {
-    const res = await axios.get("/api/products");
-    setProducts(res.data);
+    const res = await axios.get(
+      `https://backend-ecommerce-brown-gamma.vercel.app/api/products`
+    );
+    setProducts(Array.isArray(res.data) ? res.data : []);
   };
   const loadCart = async () => {
-    const res = await axios.get("/api/cart-items?expand=product");
-    setCart(res.data);
+    const res = await axios.get(
+      `https://backend-ecommerce-brown-gamma.vercel.app/api/cart-items?expand=product`
+    );
+    setCart(Array.isArray(res.data) ? res.data : []);
   };
 
   useEffect(() => {

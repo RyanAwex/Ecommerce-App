@@ -7,9 +7,12 @@ function ProductCard({ cart, loadCart }) {
 
   return cart.map((cartItem) => {
     const deleteCartItem = async () => {
-      await axios.delete(`/api/cart-items/${cartItem.productId}`, {
-        params: { variationId: cartItem.variationId },
-      });
+      await axios.delete(
+        `-https://backend-ecommerce-brown-gamma.vercel.app/api/cart-items/${cartItem.productId}`,
+        {
+          params: { variationId: cartItem.variationId },
+        }
+      );
       await loadCart();
     };
 
